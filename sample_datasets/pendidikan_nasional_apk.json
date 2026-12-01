@@ -1,0 +1,290 @@
+[
+  {
+    "provinsi": "DKI Jakarta",
+    "tahun": 2021,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 91.67,
+    "angka_partisipasi_murni": 78.02,
+    "rasio_guru_murid": 19.2,
+    "persentase_akreditasi_a": 55.6
+  },
+  {
+    "provinsi": "DKI Jakarta",
+    "tahun": 2022,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 89.16,
+    "angka_partisipasi_murni": 70.88,
+    "rasio_guru_murid": 17.8,
+    "persentase_akreditasi_a": 67.0
+  },
+  {
+    "provinsi": "DKI Jakarta",
+    "tahun": 2023,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 95.05,
+    "angka_partisipasi_murni": 73.71,
+    "rasio_guru_murid": 14.3,
+    "persentase_akreditasi_a": 42.0
+  },
+  {
+    "provinsi": "DKI Jakarta",
+    "tahun": 2024,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 75.48,
+    "angka_partisipasi_murni": 79.64,
+    "rasio_guru_murid": 16.7,
+    "persentase_akreditasi_a": 58.3
+  },
+  {
+    "provinsi": "Jawa Barat",
+    "tahun": 2021,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 86.35,
+    "angka_partisipasi_murni": 64.2,
+    "rasio_guru_murid": 17.2,
+    "persentase_akreditasi_a": 44.5
+  },
+  {
+    "provinsi": "Jawa Barat",
+    "tahun": 2022,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 84.62,
+    "angka_partisipasi_murni": 67.5,
+    "rasio_guru_murid": 20.7,
+    "persentase_akreditasi_a": 42.5
+  },
+  {
+    "provinsi": "Jawa Barat",
+    "tahun": 2023,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 97.1,
+    "angka_partisipasi_murni": 73.23,
+    "rasio_guru_murid": 20.8,
+    "persentase_akreditasi_a": 62.0
+  },
+  {
+    "provinsi": "Jawa Barat",
+    "tahun": 2024,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 91.91,
+    "angka_partisipasi_murni": 82.73,
+    "rasio_guru_murid": 18.0,
+    "persentase_akreditasi_a": 58.4
+  },
+  {
+    "provinsi": "Jawa Tengah",
+    "tahun": 2021,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 86.82,
+    "angka_partisipasi_murni": 77.88,
+    "rasio_guru_murid": 14.2,
+    "persentase_akreditasi_a": 52.0
+  },
+  {
+    "provinsi": "Jawa Tengah",
+    "tahun": 2022,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 88.94,
+    "angka_partisipasi_murni": 78.14,
+    "rasio_guru_murid": 20.3,
+    "persentase_akreditasi_a": 63.2
+  },
+  {
+    "provinsi": "Jawa Tengah",
+    "tahun": 2023,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 97.82,
+    "angka_partisipasi_murni": 69.66,
+    "rasio_guru_murid": 16.9,
+    "persentase_akreditasi_a": 51.5
+  },
+  {
+    "provinsi": "Jawa Tengah",
+    "tahun": 2024,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 85.71,
+    "angka_partisipasi_murni": 84.57,
+    "rasio_guru_murid": 15.9,
+    "persentase_akreditasi_a": 68.4
+  },
+  {
+    "provinsi": "Jawa Timur",
+    "tahun": 2021,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 84.32,
+    "angka_partisipasi_murni": 78.25,
+    "rasio_guru_murid": 19.1,
+    "persentase_akreditasi_a": 51.0
+  },
+  {
+    "provinsi": "Jawa Timur",
+    "tahun": 2022,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 86.79,
+    "angka_partisipasi_murni": 73.15,
+    "rasio_guru_murid": 14.6,
+    "persentase_akreditasi_a": 53.8
+  },
+  {
+    "provinsi": "Jawa Timur",
+    "tahun": 2023,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 77.24,
+    "angka_partisipasi_murni": 72.94,
+    "rasio_guru_murid": 18.7,
+    "persentase_akreditasi_a": 59.9
+  },
+  {
+    "provinsi": "Jawa Timur",
+    "tahun": 2024,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 90.24,
+    "angka_partisipasi_murni": 64.57,
+    "rasio_guru_murid": 19.2,
+    "persentase_akreditasi_a": 48.4
+  },
+  {
+    "provinsi": "Sumatera Utara",
+    "tahun": 2021,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 84.18,
+    "angka_partisipasi_murni": 85.17,
+    "rasio_guru_murid": 14.1,
+    "persentase_akreditasi_a": 60.3
+  },
+  {
+    "provinsi": "Sumatera Utara",
+    "tahun": 2022,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 88.77,
+    "angka_partisipasi_murni": 72.71,
+    "rasio_guru_murid": 15.9,
+    "persentase_akreditasi_a": 45.1
+  },
+  {
+    "provinsi": "Sumatera Utara",
+    "tahun": 2023,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 95.33,
+    "angka_partisipasi_murni": 73.93,
+    "rasio_guru_murid": 16.6,
+    "persentase_akreditasi_a": 54.3
+  },
+  {
+    "provinsi": "Sumatera Utara",
+    "tahun": 2024,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 90.4,
+    "angka_partisipasi_murni": 65.94,
+    "rasio_guru_murid": 17.6,
+    "persentase_akreditasi_a": 60.3
+  },
+  {
+    "provinsi": "Sulawesi Selatan",
+    "tahun": 2021,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 96.82,
+    "angka_partisipasi_murni": 68.82,
+    "rasio_guru_murid": 16.9,
+    "persentase_akreditasi_a": 51.3
+  },
+  {
+    "provinsi": "Sulawesi Selatan",
+    "tahun": 2022,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 88.93,
+    "angka_partisipasi_murni": 71.63,
+    "rasio_guru_murid": 18.3,
+    "persentase_akreditasi_a": 68.6
+  },
+  {
+    "provinsi": "Sulawesi Selatan",
+    "tahun": 2023,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 91.22,
+    "angka_partisipasi_murni": 74.05,
+    "rasio_guru_murid": 20.9,
+    "persentase_akreditasi_a": 59.0
+  },
+  {
+    "provinsi": "Sulawesi Selatan",
+    "tahun": 2024,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 87.42,
+    "angka_partisipasi_murni": 62.92,
+    "rasio_guru_murid": 21.9,
+    "persentase_akreditasi_a": 40.3
+  },
+  {
+    "provinsi": "Bali",
+    "tahun": 2021,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 80.32,
+    "angka_partisipasi_murni": 63.4,
+    "rasio_guru_murid": 19.1,
+    "persentase_akreditasi_a": 44.7
+  },
+  {
+    "provinsi": "Bali",
+    "tahun": 2022,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 79.14,
+    "angka_partisipasi_murni": 64.39,
+    "rasio_guru_murid": 14.8,
+    "persentase_akreditasi_a": 60.1
+  },
+  {
+    "provinsi": "Bali",
+    "tahun": 2023,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 90.83,
+    "angka_partisipasi_murni": 72.73,
+    "rasio_guru_murid": 17.8,
+    "persentase_akreditasi_a": 64.5
+  },
+  {
+    "provinsi": "Bali",
+    "tahun": 2024,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 75.4,
+    "angka_partisipasi_murni": 70.72,
+    "rasio_guru_murid": 21.8,
+    "persentase_akreditasi_a": 59.9
+  },
+  {
+    "provinsi": "Papua",
+    "tahun": 2021,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 80.85,
+    "angka_partisipasi_murni": 76.09,
+    "rasio_guru_murid": 16.7,
+    "persentase_akreditasi_a": 57.9
+  },
+  {
+    "provinsi": "Papua",
+    "tahun": 2022,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 77.89,
+    "angka_partisipasi_murni": 65.58,
+    "rasio_guru_murid": 15.1,
+    "persentase_akreditasi_a": 75.4
+  },
+  {
+    "provinsi": "Papua",
+    "tahun": 2023,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 91.86,
+    "angka_partisipasi_murni": 66.38,
+    "rasio_guru_murid": 15.5,
+    "persentase_akreditasi_a": 66.4
+  },
+  {
+    "provinsi": "Papua",
+    "tahun": 2024,
+    "tingkat_sekolah": "SMA/SMK/MA",
+    "angka_partisipasi_kasar": 78.59,
+    "angka_partisipasi_murni": 68.33,
+    "rasio_guru_murid": 21.7,
+    "persentase_akreditasi_a": 46.0
+  }
+]

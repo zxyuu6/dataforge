@@ -1,0 +1,121 @@
+transaksi_id,tanggal,kota_cabang,kategori_produk,nama_produk,harga_satuan,jumlah_terjual,diskon_persen,total_penjualan,metode_pembayaran
+TRX-2024000,2024-01-01,Surabaya,Olahraga,Botol Minum 1L,80000,8,20,512000,QRIS
+TRX-2024001,2024-01-02,Jakarta Selatan,Kuliner,Teh Hijau Organik,45000,8,20,288000,Cash
+TRX-2024002,2024-01-03,Bandung,Olahraga,Resistance Band Set,135000,8,15,918000,Transfer Bank
+TRX-2024003,2024-01-04,Semarang,Fashion,Kemeja Oxford Pria,299000,1,15,254150,Transfer Bank
+TRX-2024004,2024-01-05,Semarang,Olahraga,Matras Yoga Non-Slip,220000,1,10,198000,Kartu Kredit
+TRX-2024005,2024-01-06,Jakarta Selatan,Perawatan,Body Lotion Oat,95000,3,15,242250,Kartu Kredit
+TRX-2024006,2024-01-07,Surabaya,Elektronik,Mechanical Keyboard,850000,5,10,3825000,Kartu Kredit
+TRX-2024007,2024-01-08,Medan,Elektronik,Mechanical Keyboard,850000,2,15,1445000,QRIS
+TRX-2024008,2024-01-09,Surabaya,Fashion,Dress Floral Wanita,350000,9,5,2992500,QRIS
+TRX-2024009,2024-01-10,Jakarta Selatan,Perawatan,Body Lotion Oat,95000,7,15,565250,QRIS
+TRX-2024010,2024-01-11,Bandung,Elektronik,Smart Watch Pro,1200000,8,15,8160000,Transfer Bank
+TRX-2024011,2024-01-12,Semarang,Fashion,Dress Floral Wanita,350000,2,5,665000,Cash
+TRX-2024012,2024-01-13,Jakarta Selatan,Fashion,Dress Floral Wanita,350000,4,15,1190000,QRIS
+TRX-2024013,2024-01-14,Semarang,Olahraga,Matras Yoga Non-Slip,220000,2,20,352000,Cash
+TRX-2024014,2024-01-15,Jakarta Selatan,Elektronik,Headphone Wireless,650000,9,20,4680000,Kartu Kredit
+TRX-2024015,2024-01-16,Medan,Elektronik,Headphone Wireless,650000,7,0,4550000,Cash
+TRX-2024016,2024-01-17,Jakarta Pusat,Perawatan,Body Lotion Oat,95000,3,0,285000,Cash
+TRX-2024017,2024-01-18,Bandung,Kuliner,Kopi Arabika 250g,85000,5,5,403750,Kartu Kredit
+TRX-2024018,2024-01-19,Jakarta Selatan,Elektronik,Mechanical Keyboard,850000,9,15,6502500,Transfer Bank
+TRX-2024019,2024-01-20,Jakarta Pusat,Olahraga,Botol Minum 1L,80000,8,10,576000,Kartu Kredit
+TRX-2024020,2024-01-21,Jakarta Pusat,Kuliner,Kopi Arabika 250g,85000,3,0,255000,QRIS
+TRX-2024021,2024-01-22,Jakarta Selatan,Kuliner,Kopi Arabika 250g,85000,3,0,255000,Cash
+TRX-2024022,2024-01-23,Medan,Perawatan,Sunscreen SPF 50,110000,5,20,440000,Kartu Kredit
+TRX-2024023,2024-01-24,Bandung,Olahraga,Matras Yoga Non-Slip,220000,7,10,1386000,Kartu Kredit
+TRX-2024024,2024-01-25,Semarang,Perawatan,Sunscreen SPF 50,110000,9,20,792000,Transfer Bank
+TRX-2024025,2024-01-26,Surabaya,Perawatan,Sunscreen SPF 50,110000,7,15,654500,QRIS
+TRX-2024026,2024-01-27,Semarang,Elektronik,Headphone Wireless,650000,9,10,5265000,Transfer Bank
+TRX-2024027,2024-01-28,Jakarta Pusat,Perawatan,Serum Wajah Vitamin C,175000,9,10,1417500,Kartu Kredit
+TRX-2024028,2024-01-29,Semarang,Kuliner,Kopi Arabika 250g,85000,5,0,425000,Kartu Kredit
+TRX-2024029,2024-01-30,Jakarta Selatan,Perawatan,Body Lotion Oat,95000,6,0,570000,Cash
+TRX-2024030,2024-01-31,Jakarta Pusat,Elektronik,Smart Watch Pro,1200000,4,15,4080000,Transfer Bank
+TRX-2024031,2024-02-01,Jakarta Selatan,Kuliner,Kopi Arabika 250g,85000,5,0,425000,Cash
+TRX-2024032,2024-02-02,Jakarta Pusat,Kuliner,Kopi Arabika 250g,85000,2,5,161500,Cash
+TRX-2024033,2024-02-03,Semarang,Olahraga,Matras Yoga Non-Slip,220000,1,10,198000,Transfer Bank
+TRX-2024034,2024-02-04,Jakarta Selatan,Olahraga,Resistance Band Set,135000,6,15,688500,Kartu Kredit
+TRX-2024035,2024-02-05,Bandung,Kuliner,Kopi Arabika 250g,85000,6,20,408000,Cash
+TRX-2024036,2024-02-06,Jakarta Selatan,Kuliner,Teh Hijau Organik,45000,1,0,45000,Cash
+TRX-2024037,2024-02-07,Bandung,Olahraga,Botol Minum 1L,80000,4,15,272000,Kartu Kredit
+TRX-2024038,2024-02-08,Surabaya,Kuliner,Madu Hutan Murni,120000,3,10,324000,Cash
+TRX-2024039,2024-02-09,Surabaya,Elektronik,Headphone Wireless,650000,8,5,4940000,Cash
+TRX-2024040,2024-02-10,Jakarta Pusat,Kuliner,Kopi Arabika 250g,85000,9,5,726750,Kartu Kredit
+TRX-2024041,2024-02-11,Semarang,Fashion,Jaket Denim,450000,7,15,2677500,Cash
+TRX-2024042,2024-02-12,Jakarta Selatan,Elektronik,Headphone Wireless,650000,2,0,1300000,Cash
+TRX-2024043,2024-02-13,Semarang,Perawatan,Serum Wajah Vitamin C,175000,5,10,787500,Kartu Kredit
+TRX-2024044,2024-02-14,Jakarta Pusat,Elektronik,Mechanical Keyboard,850000,3,10,2295000,Cash
+TRX-2024045,2024-02-15,Semarang,Elektronik,Mechanical Keyboard,850000,1,15,722500,Transfer Bank
+TRX-2024046,2024-02-16,Surabaya,Kuliner,Madu Hutan Murni,120000,9,10,972000,QRIS
+TRX-2024047,2024-02-17,Medan,Fashion,Dress Floral Wanita,350000,2,5,665000,Transfer Bank
+TRX-2024048,2024-02-18,Bandung,Olahraga,Matras Yoga Non-Slip,220000,4,0,880000,Cash
+TRX-2024049,2024-02-19,Jakarta Pusat,Olahraga,Botol Minum 1L,80000,3,0,240000,Cash
+TRX-2024050,2024-02-20,Jakarta Pusat,Perawatan,Body Lotion Oat,95000,3,20,228000,Kartu Kredit
+TRX-2024051,2024-02-21,Semarang,Kuliner,Teh Hijau Organik,45000,2,20,72000,Transfer Bank
+TRX-2024052,2024-02-22,Jakarta Pusat,Perawatan,Body Lotion Oat,95000,1,20,76000,Cash
+TRX-2024053,2024-02-23,Medan,Kuliner,Teh Hijau Organik,45000,1,0,45000,Cash
+TRX-2024054,2024-02-24,Surabaya,Olahraga,Resistance Band Set,135000,5,10,607500,Cash
+TRX-2024055,2024-02-25,Jakarta Pusat,Olahraga,Matras Yoga Non-Slip,220000,1,20,176000,Kartu Kredit
+TRX-2024056,2024-02-26,Bandung,Perawatan,Serum Wajah Vitamin C,175000,4,20,560000,QRIS
+TRX-2024057,2024-02-27,Jakarta Pusat,Kuliner,Madu Hutan Murni,120000,9,5,1026000,Kartu Kredit
+TRX-2024058,2024-02-28,Semarang,Fashion,Jaket Denim,450000,8,5,3420000,Cash
+TRX-2024059,2024-02-29,Semarang,Fashion,Jaket Denim,450000,2,5,855000,QRIS
+TRX-2024060,2024-03-01,Jakarta Pusat,Elektronik,Mechanical Keyboard,850000,6,20,4080000,Transfer Bank
+TRX-2024061,2024-03-02,Jakarta Selatan,Kuliner,Madu Hutan Murni,120000,9,20,864000,Cash
+TRX-2024062,2024-03-03,Jakarta Selatan,Elektronik,Headphone Wireless,650000,4,0,2600000,Cash
+TRX-2024063,2024-03-04,Semarang,Perawatan,Body Lotion Oat,95000,7,15,565250,Transfer Bank
+TRX-2024064,2024-03-05,Jakarta Selatan,Kuliner,Kopi Arabika 250g,85000,6,5,484500,Transfer Bank
+TRX-2024065,2024-03-06,Semarang,Elektronik,Smart Watch Pro,1200000,6,10,6480000,Cash
+TRX-2024066,2024-03-07,Medan,Elektronik,Headphone Wireless,650000,5,15,2762500,Transfer Bank
+TRX-2024067,2024-03-08,Medan,Perawatan,Sunscreen SPF 50,110000,3,15,280500,Cash
+TRX-2024068,2024-03-09,Medan,Fashion,Dress Floral Wanita,350000,3,0,1050000,Cash
+TRX-2024069,2024-03-10,Bandung,Perawatan,Sunscreen SPF 50,110000,7,5,731500,QRIS
+TRX-2024070,2024-03-11,Jakarta Selatan,Olahraga,Resistance Band Set,135000,7,0,945000,Cash
+TRX-2024071,2024-03-12,Medan,Elektronik,Smart Watch Pro,1200000,1,5,1140000,Cash
+TRX-2024072,2024-03-13,Semarang,Elektronik,Headphone Wireless,650000,5,0,3250000,Cash
+TRX-2024073,2024-03-14,Medan,Olahraga,Resistance Band Set,135000,7,10,850500,Cash
+TRX-2024074,2024-03-15,Jakarta Selatan,Kuliner,Kopi Arabika 250g,85000,6,0,510000,QRIS
+TRX-2024075,2024-03-16,Semarang,Perawatan,Serum Wajah Vitamin C,175000,1,15,148750,QRIS
+TRX-2024076,2024-03-17,Surabaya,Fashion,Dress Floral Wanita,350000,5,15,1487500,QRIS
+TRX-2024077,2024-03-18,Semarang,Olahraga,Botol Minum 1L,80000,6,20,384000,Cash
+TRX-2024078,2024-03-19,Jakarta Selatan,Perawatan,Body Lotion Oat,95000,3,5,270750,Cash
+TRX-2024079,2024-03-20,Jakarta Pusat,Olahraga,Matras Yoga Non-Slip,220000,4,5,836000,QRIS
+TRX-2024080,2024-03-21,Surabaya,Kuliner,Madu Hutan Murni,120000,3,15,306000,QRIS
+TRX-2024081,2024-03-22,Jakarta Pusat,Olahraga,Botol Minum 1L,80000,5,15,340000,Kartu Kredit
+TRX-2024082,2024-03-23,Jakarta Pusat,Elektronik,Smart Watch Pro,1200000,2,20,1920000,Kartu Kredit
+TRX-2024083,2024-03-24,Jakarta Selatan,Kuliner,Teh Hijau Organik,45000,1,5,42750,Cash
+TRX-2024084,2024-03-25,Medan,Fashion,Dress Floral Wanita,350000,2,10,630000,QRIS
+TRX-2024085,2024-03-26,Surabaya,Fashion,Kemeja Oxford Pria,299000,2,20,478400,Kartu Kredit
+TRX-2024086,2024-03-27,Medan,Perawatan,Serum Wajah Vitamin C,175000,5,20,700000,QRIS
+TRX-2024087,2024-03-28,Surabaya,Fashion,Kemeja Oxford Pria,299000,9,10,2421900,QRIS
+TRX-2024088,2024-03-29,Bandung,Perawatan,Sunscreen SPF 50,110000,1,20,88000,Cash
+TRX-2024089,2024-03-30,Jakarta Pusat,Olahraga,Botol Minum 1L,80000,9,10,648000,QRIS
+TRX-2024090,2024-03-31,Semarang,Elektronik,Headphone Wireless,650000,4,0,2600000,Transfer Bank
+TRX-2024091,2024-04-01,Medan,Kuliner,Teh Hijau Organik,45000,1,15,38250,Cash
+TRX-2024092,2024-04-02,Medan,Elektronik,Mechanical Keyboard,850000,9,15,6502500,Transfer Bank
+TRX-2024093,2024-04-03,Surabaya,Kuliner,Madu Hutan Murni,120000,5,20,480000,Kartu Kredit
+TRX-2024094,2024-04-04,Surabaya,Elektronik,Mechanical Keyboard,850000,5,15,3612500,QRIS
+TRX-2024095,2024-04-05,Jakarta Pusat,Olahraga,Matras Yoga Non-Slip,220000,7,5,1463000,QRIS
+TRX-2024096,2024-04-06,Bandung,Olahraga,Botol Minum 1L,80000,2,15,136000,QRIS
+TRX-2024097,2024-04-07,Jakarta Selatan,Fashion,Kemeja Oxford Pria,299000,6,20,1435200,Cash
+TRX-2024098,2024-04-08,Jakarta Selatan,Elektronik,Smart Watch Pro,1200000,2,20,1920000,QRIS
+TRX-2024099,2024-04-09,Medan,Kuliner,Kopi Arabika 250g,85000,1,15,72250,QRIS
+TRX-2024100,2024-04-10,Jakarta Pusat,Olahraga,Resistance Band Set,135000,3,20,324000,Cash
+TRX-2024101,2024-04-11,Semarang,Kuliner,Madu Hutan Murni,120000,3,10,324000,QRIS
+TRX-2024102,2024-04-12,Medan,Fashion,Dress Floral Wanita,350000,4,15,1190000,Cash
+TRX-2024103,2024-04-13,Medan,Elektronik,Mechanical Keyboard,850000,1,10,765000,QRIS
+TRX-2024104,2024-04-14,Surabaya,Elektronik,Mechanical Keyboard,850000,1,0,850000,Cash
+TRX-2024105,2024-04-15,Jakarta Pusat,Olahraga,Resistance Band Set,135000,5,20,540000,Kartu Kredit
+TRX-2024106,2024-04-16,Surabaya,Olahraga,Botol Minum 1L,80000,3,15,204000,QRIS
+TRX-2024107,2024-04-17,Jakarta Selatan,Elektronik,Headphone Wireless,650000,1,20,520000,Transfer Bank
+TRX-2024108,2024-04-18,Semarang,Kuliner,Teh Hijau Organik,45000,9,10,364500,Cash
+TRX-2024109,2024-04-19,Jakarta Selatan,Perawatan,Serum Wajah Vitamin C,175000,8,5,1330000,Cash
+TRX-2024110,2024-04-20,Surabaya,Fashion,Dress Floral Wanita,350000,2,15,595000,Cash
+TRX-2024111,2024-04-21,Medan,Elektronik,Mechanical Keyboard,850000,6,0,5100000,QRIS
+TRX-2024112,2024-04-22,Jakarta Pusat,Olahraga,Matras Yoga Non-Slip,220000,3,20,528000,Transfer Bank
+TRX-2024113,2024-04-23,Jakarta Selatan,Kuliner,Kopi Arabika 250g,85000,9,5,726750,Transfer Bank
+TRX-2024114,2024-04-24,Semarang,Fashion,Jaket Denim,450000,5,0,2250000,Transfer Bank
+TRX-2024115,2024-04-25,Jakarta Pusat,Fashion,Jaket Denim,450000,1,10,405000,QRIS
+TRX-2024116,2024-04-26,Jakarta Selatan,Elektronik,Smart Watch Pro,1200000,1,20,960000,QRIS
+TRX-2024117,2024-04-27,Jakarta Selatan,Elektronik,Mechanical Keyboard,850000,1,20,680000,Cash
+TRX-2024118,2024-04-28,Semarang,Perawatan,Serum Wajah Vitamin C,175000,5,20,700000,Transfer Bank
+TRX-2024119,2024-04-29,Bandung,Olahraga,Botol Minum 1L,80000,5,20,320000,QRIS

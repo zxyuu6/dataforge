@@ -1,0 +1,47 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: dataforge-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: dataforge
+      POSTGRES_PASSWORD: dataforge_secret_password
+      POSTGRES_DB: dataforge_ai
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: dataforge-backend
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgresql://dataforge:dataforge_secret_password@postgres:5432/dataforge_ai
+      SECRET_KEY: dataforge-ai-super-secret-jwt-key-2026-production-ready
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/storage:/app/storage
+    depends_on:
+      - postgres
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: dataforge-frontend
+    restart: unless-stopped
+    environment:
+      BACKEND_URL: http://backend:8000
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:

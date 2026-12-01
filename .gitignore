@@ -1,0 +1,26 @@
+# Node & Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Python & Virtualenv
+backend/__pycache__/
+backend/*/__pycache__/
+backend/*/*/__pycache__/
+backend/*/*/*/__pycache__/
+*.pyc
+venv/
+.env
+
+# Database & user uploads
+backend/dataforge.db
+backend/test_dataforge.db
+backend/storage/uploads/*
+backend/storage/processed/*
+backend/storage/reports/*
+!backend/storage/uploads/.gitkeep
+!backend/storage/processed/.gitkeep
+!backend/storage/reports/.gitkeep
+
+.pytest_cache/
+*.log
