@@ -1,0 +1,16 @@
+.git
+**/.git
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.env
+**/.env.*
+!**/.env.example
+frontend/
+sample_datasets/
+docs/
+backend/dataforge.db
+backend/test_dataforge.db
+backend/storage/uploads/
+backend/storage/processed/
+backend/storage/reports/
