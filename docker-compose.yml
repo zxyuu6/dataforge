@@ -22,7 +22,7 @@ services:
     restart: unless-stopped
     environment:
       DATABASE_URL: postgresql://dataforge:dataforge_secret_password@postgres:5432/dataforge_ai
-      SECRET_KEY: dataforge-ai-super-secret-jwt-key-2026-production-ready
+      SECRET_KEY: ${SECRET_KEY:-change-this-secret-key-before-deployment}
     ports:
       - "8000:8000"
     volumes:
