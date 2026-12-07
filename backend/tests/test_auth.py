@@ -1,3 +1,6 @@
+import pytest
+
+
 def test_register_user(client):
     response = client.post(
         "/api/v1/auth/register",
@@ -8,6 +11,35 @@ def test_register_user(client):
     assert "access_token" in data
     assert data["user"]["email"] == "jane@dataforge.ai"
     assert data["user"]["role"] == "user"
+
+
+def test_public_registration_cannot_create_admin(client):
+    response = client.post(
+        "/api/v1/auth/register",
+        json={
+            "name": "Public Admin",
+            "email": "public-admin@dataforge.ai",
+            "password": "Password123!",
+            "role": "admin",
+        }
+    )
+    assert response.status_code == 201
+    assert response.json()["user"]["role"] == "user"
+
+
+@pytest.mark.parametrize("password", ["a" * 73, "é" * 37])
+def test_register_rejects_passwords_over_bcrypt_byte_limit(client, password):
+    response = client.post(
+        "/api/v1/auth/register",
+        json={
+            "name": "Long Password",
+            "email": "long-password@dataforge.ai",
+            "password": password,
+        }
+    )
+    assert response.status_code == 422
+    assert "72 UTF-8 bytes" in response.json()["detail"][0]["msg"]
+
 
 def test_duplicate_registration_fails(client):
     payload = {"name": "Dup", "email": "dup@dataforge.ai", "password": "Password123!"}

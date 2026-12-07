@@ -10,14 +10,13 @@ export default function RegisterPage() {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
-  const [role, setRole] = useState<'user' | 'admin'>('user');
   const [error, setError] = useState<string | null>(null);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setError(null);
     try {
-      await register(name, email, password, role);
+      await register(name, email, password);
     } catch (err: any) {
       setError(err.message || 'Failed to create account.');
     }
@@ -79,37 +78,12 @@ export default function RegisterPage() {
               <input
                 type="password"
                 required
+                minLength={8}
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
-                placeholder="Minimal 8 karakter"
+                placeholder="8+ karakter, maks. 72 byte UTF-8"
                 className="w-full pl-9 pr-3 py-2.5 bg-graphite-950 border border-graphite-700 rounded-xl text-xs text-warm-50 focus:outline-none focus:border-emerald-500"
               />
-            </div>
-          </div>
-
-          <div>
-            <label className="block text-xs font-semibold text-graphite-300 mb-1.5">Account Role</label>
-            <div className="grid grid-cols-2 gap-2">
-              <button
-                type="button"
-                onClick={() => setRole('user')}
-                className={`py-2 px-3 rounded-xl text-xs font-medium border text-left ${
-                  role === 'user' ? 'bg-emerald-500/15 border-emerald-500/40 text-emerald-300' : 'bg-graphite-950 border-graphite-700 text-graphite-400'
-                }`}
-              >
-                <div className="font-semibold">Data Analyst</div>
-                <div className="text-[10px] text-graphite-400">Personal Workspace</div>
-              </button>
-              <button
-                type="button"
-                onClick={() => setRole('admin')}
-                className={`py-2 px-3 rounded-xl text-xs font-medium border text-left ${
-                  role === 'admin' ? 'bg-emerald-500/15 border-emerald-500/40 text-emerald-300' : 'bg-graphite-950 border-graphite-700 text-graphite-400'
-                }`}
-              >
-                <div className="font-semibold">Platform Admin</div>
-                <div className="text-[10px] text-graphite-400">Catalog & Moderation</div>
-              </button>
             </div>
           </div>
 

@@ -9,7 +9,7 @@ interface AuthContextType {
   token: string | null;
   isLoading: boolean;
   login: (email: string, password: string) => Promise<void>;
-  register: (name: string, email: string, password: string, role?: string) => Promise<void>;
+  register: (name: string, email: string, password: string) => Promise<void>;
   logout: () => Promise<void>;
   activeWorkspaceId: string | null;
   setActiveWorkspaceId: (id: string | null) => void;
@@ -64,10 +64,10 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     }
   };
 
-  const register = async (name: string, email: string, password: string, role?: string) => {
+  const register = async (name: string, email: string, password: string) => {
     setIsLoading(true);
     try {
-      const res = await api.register({ name, email, password, role });
+      const res = await api.register({ name, email, password });
       localStorage.setItem('dataforge_token', res.access_token);
       setToken(res.access_token);
       setUser(res.user);

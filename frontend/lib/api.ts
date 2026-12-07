@@ -80,14 +80,48 @@ class ApiService {
 
   private async handleResponse<T>(res: Response): Promise<T> {
     if (!res.ok) {
-      const errorData = await res.json().catch(() => ({ detail: 'An unexpected network error occurred' }));
-      throw new Error(errorData.detail || `HTTP Error ${res.status}`);
+      let errorData: unknown;
+      try {
+        errorData = await res.json();
+      } catch {
+        const contentType = res.headers.get('content-type');
+        const responseType = contentType ? ` (${contentType})` : '';
+        throw new Error(`Request failed with status ${res.status}${responseType}.`);
+      }
+
+      if (typeof errorData === 'object' && errorData !== null && 'detail' in errorData) {
+        const detail = errorData.detail;
+        if (typeof detail === 'string') {
+          throw new Error(detail);
+        }
+        if (Array.isArray(detail)) {
+          const messages = detail
+            .map((issue) => {
+              if (typeof issue !== 'object' || issue === null || !('msg' in issue)) {
+                return null;
+              }
+              const message = issue.msg;
+              if (typeof message !== 'string') {
+                return null;
+              }
+              const location = 'loc' in issue && Array.isArray(issue.loc)
+                ? issue.loc.filter((part: unknown): part is string => typeof part === 'string').slice(1).join('.')
+                : '';
+              return location ? `${location}: ${message}` : message;
+            })
+            .filter((message): message is string => message !== null);
+          if (messages.length > 0) {
+            throw new Error(messages.join('; '));
+          }
+        }
+      }
+      throw new Error(`Request failed with status ${res.status}.`);
     }
     return res.json();
   }
 
   // Auth
-  async register(data: { name: string; email: string; password: string; role?: string }): Promise<AuthResponse> {
+  async register(data: { name: string; email: string; password: string }): Promise<AuthResponse> {
     const res = await fetch(`${API_BASE_URL}/auth/register`, {
       method: 'POST',
       headers: this.getHeaders(),

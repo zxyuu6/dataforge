@@ -25,7 +25,7 @@ def register(user_in: UserCreate, db: Session = Depends(get_db)):
         name=user_in.name,
         email=user_in.email,
         password_hash=get_password_hash(user_in.password),
-        role=user_in.role or UserRole.USER
+        role=UserRole.USER
     )
     db.add(user)
     db.flush()
